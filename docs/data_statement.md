@@ -23,6 +23,8 @@ The licence on Kaggle is listed as unknown. The CSV is therefore excluded from t
 
 The CSV contains 10,459 records and 24 columns. The target, RiskPerformance, contains 5,000 Good and 5,459 Bad labels. The 23 predictors describe credit history, including delinquencies, credit enquiries, and credit utilisation.
 
+A record is labelled Bad if the borrower was at least 90 days overdue on a payment within 24 months of opening the credit account, and Good otherwise.
+
 The workflow removes 588 records with all predictors set to -9 and one further duplicate, leaving 9,870 records. Remaining values of -7, -8, and -9 are treated as missing. See the [data audit](../docs/data_audit.md) for details.
 
 Missing values are replaced using training-set predictor medians, with missingness indicators added. Standardisation is also used for logistic regression.

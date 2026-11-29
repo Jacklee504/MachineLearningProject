@@ -5,7 +5,7 @@ The test set contains 947 Good and 1027 Bad cases, and uses Bad as the positive 
 Missing values -7, -8, and -9 are imputed using feature medians learned from the training data.
 
 
-Each model uses default settings, with the exceptions of the dummy model using strategy="prior" and logistic regression using max_iter=1000. No tuning was performed.
+The dummy classifier used the prior strategy. Logistic regression used max_iter=1000 and random_state=42. Random forest used random_state=42. All other estimator settings were left at their defaults. No hyperparameter tuning was performed.
 
 
 ## Training-set cross-validation
