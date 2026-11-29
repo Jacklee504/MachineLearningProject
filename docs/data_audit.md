@@ -3,15 +3,17 @@
 - Dataset shape: 10,459 rows × 24 columns
 - Variable types: 'RiskPerformance' is a string, all 23 predictors are integers.
 
-Target:
+## Target
+
 - Good: 5,000
 - Bad: 5,459
 
-Predictors:
+## Predictors
 - 23 numeric credit-history features
 
 
-Missing/data-quality findings:
+## Missing/data-quality findings
+
 - No standard NaN values
 - Special codes -7, -8 and -9 are used
 - 588 rows have all predictor values equal to -9
